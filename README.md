@@ -1,4 +1,4 @@
-<a href="https://github.com/jb3/fractal"><img width="256px" src="fractal-20261205-225802.png"/></a>
+<a href="https://github.com/jb3/fractal"><img width="256px" src="fractal-20261206-035025.png"/></a>
 
 <sub>**Full projects and portfolio available at [jb3.dev](https://jb3.dev/)**</sub>
 
